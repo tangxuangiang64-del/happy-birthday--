@@ -111,15 +111,18 @@ button:active {
 }
 
 .video-box {
-    max-width: 600px;
-    margin: 25px auto;
+    width: 100%;
+    max-width: 340px;
+    margin: 20px auto;
     border-radius: 15px;
     overflow: hidden;
 }
 
+.video-box video,
 .video-box iframe {
     width: 100%;
-    aspect-ratio: 16 / 9;
+    max-height: 460px;
+    object-fit: contain;
     border: none;
     display: block;
 }
